@@ -1,6 +1,9 @@
 ---
-## 🚀 About The Project 🚀
-This repository is a collection of practical AWS solutions architect projects that represent every aspect of AWS well-architected framework. There projects are used as the teaching and training materials to demonstrate common principles in implementing AWS solutions with respective services. 
+## 🚀 AWS Solutions Architect Projects 🚀
+**A collection of practical AWS solutions architect projects with the AWS well-architected framework.**
+
+## :book: About
+These projects are mainly built by using the AWS console to demonstrate common principles in implementing AWS solutions with respective services. Each directory contains the brief project overview, the linked article step-by-step, and the necessary files to be applied on each projects
 * **Project 1 (Security Pillar)** - Securing Application Deployment
 * **Project 2 (Reliability Pillar)** - High Availability Design on AWS
 * **Project 3 (Operational Excellence Pillar)** - Real-Time AWS Operations on Slack
