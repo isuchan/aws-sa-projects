@@ -1,5 +1,4 @@
----
-## 🚀 AWS Solutions Architect Projects 🚀
+## <div align="center">:technologist:AWS Solutions Architect Projects:cloud:</div>
 **A collection of practical AWS solutions architect projects with the AWS well-architected framework.**
 
 ## :book: About
