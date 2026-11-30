@@ -23,5 +23,5 @@ Reliability pillar is an architecture guideline that focuses on the ability of a
 * Setup failover on Route 53 DNS
 * Utilize file sharing on EFS
 
-## Project Walkthrough
+## :scroll: Project Walkthrough
 Read the step-by-step walkthrough [here](https://ichwanchandra.com/blog/aws-solutions-architect-project-reliability-part-1/)
